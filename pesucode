@@ -1,0 +1,79 @@
+Pseudocode
+START Set STUDENTS = 10 Set CLASSES = 5 Store Student1 to Student10 FOR each class FOR each student INPUT attendance WHILE attendance is not 0 or 1 Display "Invalid Input" INPUT attendance again END WHILE END FOR END FOR FOR each student Set present count = 0 FOR each class IF attendance = 1 Increase present count by 1 END IF END FOR Calculate percentage = (present count / total classes) * 100 END FOR DO Display Menu 1. View Complete Attendance Report 2. View Individual Student Report 3. View Students Below 75% Attendance 4. Exit INPUT choice IF choice = 1 Display complete attendance report ELSE IF choice = 2 INPUT student number Display individual student report ELSE IF choice = 3 FOR each student IF percentage < 75 Display student name and percentage END IF END FOR ELSE IF choice = 4 Display "Program ended successfully" ELSE Display "Invalid Choice" END IF WHILE choice is not 4 STOP
+
+⸻
+
+Flowchart
+The flowchart of the program represents the following process:
+
+Start → Initialize Students and Classes → Enter Attendance → Validate Input → Calculate Present Count → Calculate Attendance Percentage → Display Menu → Perform Selected Operation → Exit → End
+
+The flowchart image is included separately in the project repository as:
+
+flowchart.png
+
+⸻
+
+C Programming Concepts Used
+The following basic C programming concepts are used in this project:
+
+Variables
+
+Variables are used to store values such as menu choice, student number, attendance, and loop counters.
+
+Arrays
+
+A one-dimensional array is used to store the number of classes attended and attendance percentages.
+
+Two-Dimensional Array
+
+A two-dimensional array is used to store attendance because attendance depends on both the student and the class.
+
+int attendance[STUDENTS][CLASSES];
+
+For Loop
+
+for loops are used to take attendance and calculate attendance for all students.
+
+While Loop
+
+A while loop is used to check invalid attendance input.
+
+Do-While Loop
+
+A do-while loop is used to display the menu repeatedly until the user selects Exit.
+
+If-Else Statement
+
+if-else statements are used for input validation and checking whether attendance is below 75%.
+
+Switch Statement
+
+A switch statement is used to perform different operations according to the menu choice.
+
+printf() and scanf()
+
+printf() is used to display information and scanf() is used to take input from the user.
+
+⸻
+
+Compilation and Execution
+Using GCC
+
+Compile the program using:
+
+gcc student_attendance.c -o student_attendance
+
+Run the program using:
+
+./student_attendance
+
+On Windows
+
+After compilation, the program can be executed using:
+
+student_attendance.exe
+
+The program can also be compiled and executed using any C-supported IDE or compiler.
+
+⸻
