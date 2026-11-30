@@ -1,0 +1,20 @@
+Algorithm — Student Attendance Analyzer
+
+1. Start the program.
+2. Store the names of 10 students.
+3. Create a 2D array to store attendance for 5 classes.
+4. Ask the user to enter attendance for each student:
+    * 1 for Present
+    * 0 for Absent
+5. Check the input. If it is not 0 or 1, ask the user to enter it again.
+6. Count the number of classes attended by each student.
+7. Calculate attendance percentage using:
+    Attendance % = (Classes Present / Total Classes) × 100
+8. Display the menu:
+    * Complete Attendance Report
+    * Individual Student Report
+    * Students Below 75% Attendance
+    * Exit
+9. Perform the operation selected by the user.
+10. Repeat the menu until the user selects Exit.
+11. End the program.
